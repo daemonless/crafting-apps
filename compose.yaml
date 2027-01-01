@@ -14,7 +14,7 @@ name: crafting-apps
 x-daemonless:
   title: Crafting Apps
   icon: ':material-palette:'
-  category: Photos & Media
+  category: Media & Photos
   description: ArtCraft's sixteen open-source, clean-room creative and office apps (PhotoCraft, VectorCraft, FilmCraft, LightCraft, PdfCraft, EffectCraft, DesignCraft, WordCraft, GridCraft, DeckCraft, FigCraft, SoundCraft, CADCraft, Craft Anything, TextureCraft, MaterialCraft) as WebAssembly web apps. Pick the ones you want.
   upstream_url: https://github.com/storytold
   web_url: https://getartcraft.com/apps
